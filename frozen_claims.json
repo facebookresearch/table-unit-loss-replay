@@ -1,0 +1,150 @@
+{
+  "conditions": {
+    "docling_std/bpc3": {
+      "articles": 86,
+      "judged": 4476,
+      "loss_percent_display": "2.9",
+      "loss_rate": 0.028596961572832886
+    },
+    "docling_std/bpc3l": {
+      "articles": 86,
+      "judged": 4476,
+      "loss_percent_display": "2.1",
+      "loss_rate": 0.02122430741733691
+    },
+    "docling_std/chonkie_tab": {
+      "articles": 86,
+      "judged": 4474,
+      "loss_percent_display": "4.8",
+      "loss_rate": 0.048278945015645953
+    },
+    "docling_std/dl_hybrid": {
+      "articles": 86,
+      "judged": 4457,
+      "loss_percent_display": "9.4",
+      "loss_rate": 0.09356069104779
+    },
+    "docling_std/lc_rcts": {
+      "articles": 86,
+      "judged": 4476,
+      "loss_percent_display": "56.6",
+      "loss_rate": 0.5663538873994638
+    },
+    "docling_std/li_sentence": {
+      "articles": 86,
+      "judged": 4476,
+      "loss_percent_display": "12.5",
+      "loss_rate": 0.12511170688114387
+    },
+    "pymupdf4llm/bpc3": {
+      "articles": 86,
+      "judged": 4359,
+      "loss_percent_display": "11.0",
+      "loss_rate": 0.11011699931176876
+    },
+    "pymupdf4llm/bpc3l": {
+      "articles": 86,
+      "judged": 4359,
+      "loss_percent_display": "7.3",
+      "loss_rate": 0.07272310162881394
+    },
+    "pymupdf4llm/chonkie_tab": {
+      "articles": 86,
+      "judged": 4357,
+      "loss_percent_display": "28.8",
+      "loss_rate": 0.2875831994491623
+    },
+    "pymupdf4llm/lc_rcts": {
+      "articles": 86,
+      "judged": 4359,
+      "loss_percent_display": "22.8",
+      "loss_rate": 0.2278045423262216
+    },
+    "pymupdf4llm/li_sentence": {
+      "articles": 86,
+      "judged": 4359,
+      "loss_percent_display": "15.7",
+      "loss_rate": 0.15714613443450332
+    },
+    "pypdf/bpc3": {
+      "articles": 84,
+      "judged": 4030,
+      "loss_percent_display": "30.1",
+      "loss_rate": 0.3014888337468983
+    },
+    "pypdf/bpc3l": {
+      "articles": 84,
+      "judged": 4038,
+      "loss_percent_display": "15.8",
+      "loss_rate": 0.15775136206042595
+    },
+    "pypdf/chonkie_tab": {
+      "articles": 84,
+      "judged": 4040,
+      "loss_percent_display": "20.8",
+      "loss_rate": 0.20767326732673266
+    },
+    "pypdf/lc_rcts": {
+      "articles": 84,
+      "judged": 4030,
+      "loss_percent_display": "30.1",
+      "loss_rate": 0.3014888337468983
+    },
+    "pypdf/li_sentence": {
+      "articles": 84,
+      "judged": 4041,
+      "loss_percent_display": "12.5",
+      "loss_rate": 0.12496906706260827
+    },
+    "ref_md/bpc3": {
+      "articles": 88,
+      "judged": 4695,
+      "loss_percent_display": "0.4",
+      "loss_rate": 0.00362087326943557
+    },
+    "ref_md/bpc3l": {
+      "articles": 88,
+      "judged": 4695,
+      "loss_percent_display": "0.3",
+      "loss_rate": 0.0027689030883919063
+    },
+    "ref_md/chonkie_tab": {
+      "articles": 88,
+      "judged": 4695,
+      "loss_percent_display": "0.8",
+      "loss_rate": 0.008093716719914802
+    },
+    "ref_md/lc_rcts": {
+      "articles": 88,
+      "judged": 4695,
+      "loss_percent_display": "33.7",
+      "loss_rate": 0.33716719914802984
+    },
+    "ref_md/li_sentence": {
+      "articles": 88,
+      "judged": 4695,
+      "loss_percent_display": "11.5",
+      "loss_rate": 0.11522896698615548
+    }
+  },
+  "predictions": {
+    "at_most_ten_percent": {
+      "by_input": {
+        "docling_std": true,
+        "pymupdf4llm": false,
+        "ref_md": true
+      },
+      "met": 2,
+      "total": 3
+    },
+    "half_recursive_and_no_worse_than_sentence": {
+      "by_input": {
+        "docling_std": true,
+        "pymupdf4llm": true,
+        "ref_md": true
+      },
+      "met": 3,
+      "total": 3
+    }
+  }
+}
